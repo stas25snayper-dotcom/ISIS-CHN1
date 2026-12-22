@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="430" viewBox="0 0 850 430">
+<rect width="100%" height="100%" fill="white"/>
+<text x="65" y="30" font-size="21" font-family="sans-serif">Sampled chain latency · udp · 600.000 s</text>
+<text x="65" y="51" font-size="13" fill="#555" font-family="sans-serif">187448 sampled cycles; threshold 200 µs; not all cycles</text>
+<path d="M 65 70 V 330 H 820" stroke="#555" fill="none"/>
+<rect x="73" y="330.00" width="48" height="0.00" fill="#2474ac"/>
+<text x="97" y="350" text-anchor="middle" font-size="12">0–20</text>
+<rect x="141" y="330.00" width="48" height="0.00" fill="#2474ac"/>
+<text x="165" y="350" text-anchor="middle" font-size="12">20–40</text>
+<rect x="209" y="85.00" width="48" height="245.00" fill="#2474ac"/>
+<text x="233" y="80.00" text-anchor="middle" font-size="12">178816</text>
+<text x="233" y="350" text-anchor="middle" font-size="12">40–60</text>
+<rect x="277" y="319.11" width="48" height="10.89" fill="#2474ac"/>
+<text x="301" y="314.11" text-anchor="middle" font-size="12">7951</text>
+<text x="301" y="350" text-anchor="middle" font-size="12">60–80</text>
+<rect x="345" y="329.87" width="48" height="0.13" fill="#2474ac"/>
+<text x="369" y="324.87" text-anchor="middle" font-size="12">93</text>
+<text x="369" y="350" text-anchor="middle" font-size="12">80–100</text>
+<rect x="413" y="329.96" width="48" height="0.04" fill="#2474ac"/>
+<text x="437" y="324.96" text-anchor="middle" font-size="12">30</text>
+<text x="437" y="350" text-anchor="middle" font-size="12">100–120</text>
+<rect x="481" y="329.96" width="48" height="0.04" fill="#2474ac"/>
+<text x="505" y="324.96" text-anchor="middle" font-size="12">28</text>
+<text x="505" y="350" text-anchor="middle" font-size="12">120–140</text>
+<rect x="549" y="329.93" width="48" height="0.07" fill="#2474ac"/>
+<text x="573" y="324.93" text-anchor="middle" font-size="12">52</text>
+<text x="573" y="350" text-anchor="middle" font-size="12">140–160</text>
+<rect x="617" y="329.92" width="48" height="0.08" fill="#2474ac"/>
+<text x="641" y="324.92" text-anchor="middle" font-size="12">60</text>
+<text x="641" y="350" text-anchor="middle" font-size="12">160–180</text>
+<rect x="685" y="329.91" width="48" height="0.09" fill="#2474ac"/>
+<text x="709" y="324.91" text-anchor="middle" font-size="12">69</text>
+<text x="709" y="350" text-anchor="middle" font-size="12">180–200</text>
+<rect x="753" y="329.52" width="48" height="0.48" fill="#d05a42"/>
+<text x="777" y="324.52" text-anchor="middle" font-size="12">349</text>
+<text x="777" y="350" text-anchor="middle" font-size="12">&gt;200</text>
+<text x="440" y="395" text-anchor="middle" font-size="15">Latency, µs</text></svg>
