@@ -1,0 +1,9 @@
+Compiler: GCC g++ 14.2.0
+Platform: Linux x86_64
+Build: g++ -std=c++17 -O2 -Wall -Wextra -Wpedantic; additional compile with -Werror passed
+Network test: UDP 127.0.0.1, three independent processes
+RAW: compiled, not executed (no CAP_NET_RAW)
+CMake/GDB: not installed in the execution environment
+Fallback compiler build and integration tests: passed
+Ethernet frame encode/decode tests: passed
+Workflow YAML: parsed locally; actual GitHub runner not yet executed

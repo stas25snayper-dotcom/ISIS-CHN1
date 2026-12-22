@@ -1,0 +1,23 @@
+original.conf
+payload_size=1024 process_iters=4 csv_every=50 timeout_ms=100 stop_on_over_200us=0
+exit_code=0
+
+custom.conf
+payload_size=512 process_iters=7 csv_every=20 timeout_ms=200 stop_on_over_200us=0
+exit_code=0
+
+invalid.conf
+Error: line 1: out of range: payload_size
+exit_code=2
+
+missing_eq.conf
+Error: line 1: expected key=value
+exit_code=2
+
+unknown.conf
+Error: line 1: unknown key: unknown
+exit_code=2
+
+absent.conf
+Error: cannot open config: results/absent.conf
+exit_code=2

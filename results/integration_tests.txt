@@ -1,0 +1,9 @@
+Protocol, Ethernet frames and computation OK; accepted=5000; rejected=5000
+[temporary test dir]/normal: files OK; transport=udp; samples=161; over=1840; latency=FAIL; rate=PASS; correctness=PASS
+Normal three-process UDP exchange: PASS
+[temporary test dir]/wrong_computation: files OK; transport=udp; samples=241; over=1289; latency=FAIL; rate=PASS; correctness=FAIL
+Wrong computation detected: PASS
+[temporary test dir]/missing_peers: files OK; transport=udp; samples=0; over=0; latency=FAIL; rate=FAIL; correctness=FAIL
+Missing responders detected: PASS
+SIGSEGV diagnostic mode: PASS (no core generated)
+All integration scenarios passed.

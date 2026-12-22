@@ -1,0 +1,1 @@
+Protocol, Ethernet frames and computation OK; accepted=5000; rejected=5000

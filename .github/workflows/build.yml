@@ -1,0 +1,37 @@
+name: CHN1 build and tests
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: cmake -S chn1_raw -B build -DCMAKE_BUILD_TYPE=Release
+      - run: cmake --build build --parallel
+      - run: set -o pipefail; ctest --test-dir build -V | tee /tmp/chn1-ctest.log
+        shell: bash
+      - run: bash chn1_raw/quick_start.sh local 5 results/ci_smoke
+      - run: python3 chn1_raw/check_results.py results/ci_smoke --require-completed
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: local-smoke
+          path: |
+            results/ci_smoke
+            /tmp/chn1-ctest.log
+  debugger:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y gdb
+      - run: bash chn1_raw/debug_test.sh results/ci_debugger
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: gdb-protocol
+          path: results/ci_debugger

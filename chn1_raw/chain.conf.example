@@ -1,0 +1,6 @@
+# Настройки варианта 3
+payload_size=1024
+process_iters=4
+csv_every=50
+timeout_ms=100
+stop_on_over_200us=0

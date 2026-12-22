@@ -1,0 +1,7 @@
+/build*/
+/chain_out/
+*.o
+*.exe
+core
+core.*
+__pycache__/

@@ -1,0 +1,29 @@
+name: CHN1 benchmark
+on:
+  workflow_dispatch:
+    inputs:
+      seconds:
+        description: Local UDP duration (seconds)
+        type: choice
+        options:
+          - '60'
+          - '600'
+        default: '60'
+permissions:
+  contents: read
+jobs:
+  benchmark:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: bash chn1_raw/quick_start.sh build
+      - run: bash chn1_raw/quick_start.sh local "$DURATION" results/benchmark
+        env:
+          DURATION: ${{ inputs.seconds }}
+      - run: python3 chn1_raw/check_results.py results/benchmark --require-completed
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: local-udp-${{ inputs.seconds }}s
+          path: results/benchmark
