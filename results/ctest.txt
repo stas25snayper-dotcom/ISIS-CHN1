@@ -1,0 +1,36 @@
+UpdateCTestConfiguration  from :/home/runner/work/ISIS-CHN1/ISIS-CHN1/build/DartConfiguration.tcl
+Parse Config file:/home/runner/work/ISIS-CHN1/ISIS-CHN1/build/DartConfiguration.tcl
+Test project /home/runner/work/ISIS-CHN1/ISIS-CHN1/build
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added 0 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 1
+    Start 1: core_and_config_fuzz
+
+1: Test command: /home/runner/work/ISIS-CHN1/ISIS-CHN1/build/test_core
+1: Working Directory: /home/runner/work/ISIS-CHN1/ISIS-CHN1/build
+1: Test timeout computed to be: 60
+1: Protocol, Ethernet frames and computation OK; accepted=5000; rejected=5000
+1/2 Test #1: core_and_config_fuzz .............   Passed    4.74 sec
+test 2
+    Start 2: local_udp_integration
+
+2: Test command: /usr/bin/python3.14 "/home/runner/work/ISIS-CHN1/ISIS-CHN1/chn1_raw/integration_test.py" "/home/runner/work/ISIS-CHN1/ISIS-CHN1/build/chain_poc"
+2: Working Directory: /home/runner/work/ISIS-CHN1/ISIS-CHN1/build
+2: Test timeout computed to be: 45
+2: /tmp/chn1-integration-7lry0o9j/normal: files OK; transport=udp; samples=577; over=11; latency=FAIL; rate=PASS; correctness=PASS
+2: Normal three-process UDP exchange: PASS
+2: /tmp/chn1-integration-7lry0o9j/wrong_computation: files OK; transport=udp; samples=547; over=7; latency=FAIL; rate=PASS; correctness=FAIL
+2: Wrong computation detected: PASS
+2: /tmp/chn1-integration-7lry0o9j/missing_peers: files OK; transport=udp; samples=0; over=0; latency=FAIL; rate=FAIL; correctness=FAIL
+2: Missing responders detected: PASS
+2: SIGSEGV diagnostic mode: PASS (no core generated)
+2: All integration scenarios passed.
+2/2 Test #2: local_udp_integration ............   Passed    5.13 sec
+
+100% tests passed out of 2
+
+Total Test time (real) =   9.93 sec

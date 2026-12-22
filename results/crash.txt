@@ -1,0 +1,14 @@
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/usr/lib/x86_64-linux-gnu/libthread_db.so.1".
+Intentional test SIGSEGV
+
+Program received signal SIGSEGV, Segmentation fault.
+__pthread_kill_implementation (threadid=<optimized out>, signo=11, no_tid=0) at ./nptl/pthread_kill.c:44
+warning: 44	./nptl/pthread_kill.c: No such file or directory
+#0  __pthread_kill_implementation (threadid=<optimized out>, signo=11, no_tid=0) at ./nptl/pthread_kill.c:44
+#1  __pthread_kill_internal (threadid=<optimized out>, signo=11) at ./nptl/pthread_kill.c:89
+#2  __GI___pthread_kill (threadid=<optimized out>, signo=signo@entry=11) at ./nptl/pthread_kill.c:100
+#3  0x00007ffff7847c9e in __GI_raise (sig=11) at ../sysdeps/posix/raise.c:26
+#4  0x000055555555a591 in main (argc=2, argv=0x7fffffffd698) at /home/runner/work/ISIS-CHN1/ISIS-CHN1/chn1_raw/chain_main.cpp:41
+warning: Memory read failed for corefile section, 4096 bytes at 0xffffffffff600000.
+Saved corefile core

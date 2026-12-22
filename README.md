@@ -75,3 +75,11 @@ bash chn1_raw/quick_start.sh local 600
 [600 с: гистограмма](results/local_600s/timing_hist.svg) · [сводка](results/local_600s/chain_summary.txt) · [CSV](results/local_600s/chain_samples.csv) · [проверка артефакта](results/local_600s/verification.md) · [Инструкция публикации на GitHub](docs/GITHUB_START.md)
 
 [Повторная проверка проекта](results/verification.md)
+
+## Автоматические проверки и отладка
+
+GitHub Actions: сборка и тестирование #2, коммит 9b505fd — успех за 49 с. CTest: 2 из 2 тестов (100%), в том числе 10 000 конфигураций и интеграционные сценарии. GDB: зафиксирован намеренный SIGSEGV, создан временный core dump, прочитан стек вызовов. Пять секунд локального UDP smoke-test: 71 225 циклов, 0 неверных результатов и 0 тайм-аутов.
+
+[Протокол CTest](results/ctest.txt) · [Протокол SIGSEGV](results/crash.txt) · [Стек из core dump](results/backtrace.txt) · [Проверка артефактов](results/ci_verification.md) · [Лабораторная №3](results/LAB3.md)
+
+**Статус:** исходный код, локальные испытания и программные проверки выполнены; физические испытания на трёх ПК ещё не выполнены, поэтому соответствие строгому сетевому порогу не подтверждено.

@@ -3,8 +3,9 @@ Platform: Linux x86_64
 Build: g++ -std=c++17 -O2 -Wall -Wextra -Wpedantic; additional compile with -Werror passed
 Network test: UDP 127.0.0.1, three independent processes
 RAW: compiled, not executed (no CAP_NET_RAW)
-CMake/GDB: not installed in the execution environment
+CMake/GDB: not installed in the original local execution environment; executed on GitHub Actions runner in CI #2
 Fallback compiler build and integration tests: passed
 Ethernet frame encode/decode tests: passed
 Workflow YAML: parsed locally; GitHub Actions build and tests reported success (33 s)
 GitHub Actions CHN1 benchmark #1: success (10 min 26 s including build/upload), commit 596eb88; actual UDP run 600 s
+GitHub Actions CHN1 build and tests #2: success (49 s), commit 9b505fd; CTest 2/2 passed, actual GDB core dump generated and read; smoke-test 5 s completed
